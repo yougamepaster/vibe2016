@@ -15,7 +15,7 @@ also it has quite a bunch of issues, if you encounter any please tell me
 
 paste this into the top of your executor's editor
 ```lua
-// config settings
+--// config settings
 getgenv().config = {
     old_console  = true,
     old_plist    = true,
