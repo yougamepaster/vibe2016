@@ -13,5 +13,5 @@ also it has quite a bunch of issues, if you encounter any please tell me
 
 # loadstring:
 ```lua
-loadstring(game:HttpGet('https://github.com/yougamepaster/vibe2016/raw/refs/heads/main/vibe2016.lua'))()
+loadstring(game:HttpGet('https://raw.githubusercontent.com/yougamepaster/vibe2016/refs/heads/main/vibe2016.lua'))()
 ```
