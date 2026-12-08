@@ -9,3 +9,8 @@ also it has quite a bunch of issues, if you encounter any please tell me
 # known issues:
 * send friend request is available in playerlist even if you select yourself
 * backpack and hotbar becoming unusable in some games
+
+# loadstring:
+```lua
+loadstring(game:HttpGet('https://github.com/yougamepaster/vibe2016/raw/refs/heads/main/vibe2016.lua'))()
+```
