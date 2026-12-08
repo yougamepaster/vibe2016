@@ -1,15 +1,15 @@
 --// config settings
-getgenv().config = {
-    old_console  = true,
-    old_plist    = true,
-    old_graphics = true,
-    legacy_chat  = true,
-    dev          = true,
-}
+--getgenv().config = {
+--    old_console  = true,
+--    old_plist    = true,
+--    old_graphics = true,
+--    legacy_chat  = true,
+--    dev          = true,
+--}
 
-getgenv().theme = "Classic 2016" -- Options: "Classic 2016", "Midnight", "Synapse X", "Cyberpunk"
+--getgenv().theme = "Classic 2016" -- Options: "Classic 2016", "Midnight", "Synapse X", "Cyberpunk"
 
-getgenv().mods = { fps_counter = false, built_in_silentre = false, c00l_mode = false }
+--getgenv().mods = { fps_counter = false, built_in_silentre = false, c00l_mode = false }
 
 --// ============================================================
 --// THEMES
