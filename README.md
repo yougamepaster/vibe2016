@@ -9,6 +9,7 @@ also it has quite a bunch of issues, if you encounter any please tell me
 # known issues:
 * send friend request is available in playerlist even if you select yourself
 * backpack and hotbar becoming unusable in some games
+* topbarapp doesn't gets hidden in some of the games, possibly executor-dependent issue?
 
 # loadstring:
 ```lua
